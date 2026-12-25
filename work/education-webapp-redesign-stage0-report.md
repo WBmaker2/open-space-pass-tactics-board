@@ -7,9 +7,9 @@
 
 | 자원 | 저장소/버전 | 아카이브 SHA-256 | 라이선스 | 결과 | 런타임 갱신 | 경로/사유 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `impeccable` | `pbakaus/impeccable@b0594c72d18006b5865c70eb3a97e8b04064e600` | `7b3fb0692e3a4cd9573734f75a40e74026052932c57face1aa1b080427e4386b` | `Apache-2.0` | `available` | `no` | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md` |
-| `ui-ux-pro-max` | `nextlevelbuilder/ui-ux-pro-max-skill@8bd29e775453ebcae52b6e6514fbf134df0c5770` | `4516deaaafeacadc1c373b63c43fd580b2446f65cdc990a0e5f9a522cedf7b52` | `MIT` | `available` | `no` | `/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md` |
-| `redesign-existing-projects` | `Leonxlnx/taste-skill@ccbc15639c97057cbfcf32ecebc38ef716e4bb37` | `aca57bda13d97d90e0229f55fd895e2492ae5ecf7aa59b52a89ccbce805f23e6` | `MIT` | `available` | `no` | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md` |
+| `impeccable` | `pbakaus/impeccable@b0594c72d18006b5865c70eb3a97e8b04064e600` | `7b3fb0692e3a4cd9573734f75a40e74026052932c57face1aa1b080427e4386b` | `Apache-2.0` | `available` | `no` | `~/.codex/skills/impeccable/SKILL.md` |
+| `ui-ux-pro-max` | `nextlevelbuilder/ui-ux-pro-max-skill@8bd29e775453ebcae52b6e6514fbf134df0c5770` | `4516deaaafeacadc1c373b63c43fd580b2446f65cdc990a0e5f9a522cedf7b52` | `MIT` | `available` | `no` | `~/.codex/skills/ui-ux-pro-max/SKILL.md` |
+| `redesign-existing-projects` | `Leonxlnx/taste-skill@ccbc15639c97057cbfcf32ecebc38ef716e4bb37` | `aca57bda13d97d90e0229f55fd895e2492ae5ecf7aa59b52a89ccbce805f23e6` | `MIT` | `available` | `no` | `~/.codex/skills/redesign-existing-projects/SKILL.md` |
 | `imagegen` | `Codex-provided@-` | `-` | `-` | `provided-by-codex` | `no` | `Codex-provided Skill; Stage 0 does not download it` |
 
 ## 고정 자원 상세

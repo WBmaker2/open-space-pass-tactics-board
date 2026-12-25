@@ -14,11 +14,11 @@
 
 | 역할 | 상태 | 실제 문서 | 확인 시점(UTC) |
 |---|---|---|---|
-| `$education-webapp-redesign` | available | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md` | 2026-08-30 |
-| `$impeccable` | available | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md` | 2026-08-30 |
-| `$ui-ux-pro-max` | available | `/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 |
-| `$redesign-existing-projects` | available | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 |
-| `$imagegen` | provided by Codex | `/Users/kimhongnyeon/.codex/skills/.system/imagegen/SKILL.md` | 2026-08-30 |
+| `$education-webapp-redesign` | available | `~/.codex/skills/education-webapp-redesign/SKILL.md` | 2026-08-30 |
+| `$impeccable` | available | `~/.codex/skills/impeccable/SKILL.md` | 2026-08-30 |
+| `$ui-ux-pro-max` | available | `~/.codex/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 |
+| `$redesign-existing-projects` | available | `~/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 |
+| `$imagegen` | provided by Codex | `~/.codex/skills/.system/imagegen/SKILL.md` | 2026-08-30 |
 
 Stage 0의 고정 자원·커밋·SHA-256·라이선스 및 런타임 갱신 결과는 `work/education-webapp-redesign-stage0-report.md`에 기록했습니다. Stage 0은 코드·의존성을 수정하지 않았습니다.
 

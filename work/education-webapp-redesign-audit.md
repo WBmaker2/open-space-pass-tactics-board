@@ -12,7 +12,7 @@ Method: degraded single-context (이 세션에 `spawn_agent`가 노출되지 않
 
 ### 자동 검사
 
-- `node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src` — exit 0, 결과 `[]`.
+- `node ~/.codex/skills/impeccable/scripts/detect.mjs --json src` — exit 0, 결과 `[]`.
 - `npm run lint` — exit 0.
 - `npm run typecheck` — exit 0.
 - `npm run test:run` — exit 0, 10개 파일/106개 테스트 통과.
